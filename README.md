@@ -27,20 +27,3 @@ This project demonstrates the complete **Machine Learning pipeline**, including:
 The project highlights how **Machine Learning can be applied in the real estate industry to estimate property prices and support data-driven decision making**.
 
 ---
-
-## 👨‍💻 Author
-
-**Hari Krishna**
-
-Passionate about **Machine Learning, Artificial Intelligence, and Data Science**.
-
-GitHub:
-https://github.com/harikrishhh07
-
----
-
-## 📜 License
-
-This project is licensed under the **MIT License**.
-
-You are free to use, modify, and distribute this project for educational and research purposes.
